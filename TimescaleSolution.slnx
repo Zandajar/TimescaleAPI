@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TimescaleAPI.Application/TimescaleAPI.Application.csproj" />
+    <Project Path="src/TimescaleAPI.Contracts/TimescaleAPI.Contracts.csproj" />
+    <Project Path="src/TimescaleAPI.Domain/TimescaleAPI.Domain.csproj" />
+    <Project Path="src/TimescaleAPI.Infrastructure.Data/TimescaleAPI.Infrastructure.Data.csproj" />
+  </Folder>
+  <Folder Name="/src/TimescaleAPI.Web/">
+    <Project Path="src/TimescaleAPI.Web/TimescaleAPI.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TimescaleAPI.Tests/TimescaleAPI.Tests.csproj" />
+  </Folder>
+</Solution>
